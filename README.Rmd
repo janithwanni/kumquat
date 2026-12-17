@@ -119,7 +119,7 @@ ggplot(d_vertical, aes(x = x, y = y, colour = class)) +
 ks <- kumquat(
   rfmodel_bundled,
   d_vertical,
-  pois,
+  d_vertical[pois, ],
   class_names = unique(d_vertical$class)
 )
 ```
@@ -155,7 +155,7 @@ The output from `kumquat` will be a list containing the following elements.
   3. coef_mat: The coefficients
   4. model: the glm_net model object
 
-3. point_of_interest
+3. point_of_interest: The row of data for the point of interest
 4. train_data
 
 
