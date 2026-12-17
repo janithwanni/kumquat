@@ -19,3 +19,4 @@
 ^.*\.Rcheck$
 ^CRAN-SUBMISSION$
 ^paper$
+^revdep$
