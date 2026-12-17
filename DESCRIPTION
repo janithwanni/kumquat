@@ -10,6 +10,8 @@ Roxygen: list(markdown = TRUE)
 Suggests: 
     caret,
     colorspace,
+    detourr,
+    gifski,
     knitr,
     lime,
     nlme,
@@ -23,12 +25,16 @@ Config/testthat/edition: 3
 Imports: 
     bundle,
     dplyr,
+    geozoo,
     ggplot2,
     glmnet,
     glue,
     logger,
+    grDevices,
     rlang,
-    tidyr
+    stats,
+    tidyr,
+    tourr
 Depends: 
     R (>= 4.1.0)
 LazyData: true
