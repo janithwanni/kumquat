@@ -1,6 +1,46 @@
 # Changelog
 
-## kumquat 1.2.0
+## kumquat 2.0.0
+
+### Breaking changes
+
+- Points of interest are now given as data rows instead of row numbers.
+  [`kumquat()`](https://janithwanni.github.io/kumquat/reference/kumquat.md)
+  takes `pois` as a data frame with one row per point of interest, and
+  [`generate_perturbations()`](https://janithwanni.github.io/kumquat/reference/generate_perturbations.md)
+  takes `poi` as a single-row data frame, so explanations can be made at
+  points that are not in the training data. Replace
+  `kumquat(model, data, 1)` with `kumquat(model, data, data[1, ])`.
+- [`generate_perturbations()`](https://janithwanni.github.io/kumquat/reference/generate_perturbations.md)
+  now defaults `predictors` to the columns of `poi` rather than of
+  `data`.
+- The `point_of_interest` element of each
+  [`kumquat()`](https://janithwanni.github.io/kumquat/reference/kumquat.md)
+  result is now the data row of the point of interest rather than its
+  row number.
+
+### Tours of explanations
+
+- New
+  [`make_kumquat_tour()`](https://janithwanni.github.io/kumquat/reference/make_kumquat_tour.md)
+  collects the neighbourhood (as a cube), the perturbations, the point
+  of interest and the part of the surrogate’s decision boundary inside
+  the neighbourhood, scaled so that the neighbourhood is the unit cube.
+  Perturbations where the surrogate disagrees with the black box are
+  faded, and the tour starts looking along the normal of the boundary so
+  that it first appears edge-on.
+- New
+  [`animate_kumquat()`](https://janithwanni.github.io/kumquat/reference/animate_kumquat.md)
+  plays the tour with `tourr`, as a projection or a slice tour centred
+  at the point of interest, on screen or to a GIF.
+- New
+  [`explore_kumquat()`](https://janithwanni.github.io/kumquat/reference/explore_kumquat.md)
+  shows the tour as an interactive `detourr` widget.
+- New vignette,
+  [`vignette("high-dimensional-tours")`](https://janithwanni.github.io/kumquat/articles/high-dimensional-tours.md),
+  on looking at explanations with more than two features.
+
+### Local models
 
 - [`kumquat()`](https://janithwanni.github.io/kumquat/reference/kumquat.md)
   gains `perturb_fun`, `weight_fun` and `surrogate_fun` arguments, so
@@ -37,6 +77,12 @@
   [`kumquat()`](https://janithwanni.github.io/kumquat/reference/kumquat.md)
   gains `weighted`, `kernel_width` and `dist_fun` arguments to fit the
   local model with proximity weights.
+
+### Documentation
+
+- New vignette,
+  [`vignette("comparison_guide")`](https://janithwanni.github.io/kumquat/articles/comparison_guide.md),
+  comparing kumquat with lime.
 
 ## kumquat 1.1.0
 

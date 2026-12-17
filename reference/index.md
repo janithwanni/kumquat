@@ -2,6 +2,8 @@
 
 ## All functions
 
+- [`animate_kumquat()`](https://janithwanni.github.io/kumquat/reference/animate_kumquat.md)
+  : Animate a kumquat explanation with a tour
 - [`d_multi`](https://janithwanni.github.io/kumquat/reference/d_multi.md)
   : Complex Boundary Example Dataset
 - [`d_multitwo`](https://janithwanni.github.io/kumquat/reference/d_multitwo.md)
@@ -10,6 +12,8 @@
   : Oblique Boundary Example Dataset
 - [`d_vertical`](https://janithwanni.github.io/kumquat/reference/d_vertical.md)
   : Vertical Boundary Example Dataset
+- [`explore_kumquat()`](https://janithwanni.github.io/kumquat/reference/explore_kumquat.md)
+  : Explore a kumquat explanation interactively
 - [`fit_local_model()`](https://janithwanni.github.io/kumquat/reference/fit_local_model.md)
   : Fit Local Linear Model and Compute Feature Importance
 - [`generate_perturbations()`](https://janithwanni.github.io/kumquat/reference/generate_perturbations.md)
@@ -18,6 +22,8 @@
   : Compute LIME-style Kernel Weights for Perturbations
 - [`kumquat()`](https://janithwanni.github.io/kumquat/reference/kumquat.md)
   : Complete Local Interpretation Pipeline
+- [`make_kumquat_tour()`](https://janithwanni.github.io/kumquat/reference/make_kumquat_tour.md)
+  : Build a tour of a kumquat explanation
 - [`pinch_importance()`](https://janithwanni.github.io/kumquat/reference/pinch_importance.md)
   : Extract and Combine Feature Importances from Kumquat Objects
 - [`plot_interest()`](https://janithwanni.github.io/kumquat/reference/plot_interest.md)
