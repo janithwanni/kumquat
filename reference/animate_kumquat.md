@@ -100,7 +100,7 @@ ks <- kumquat(
   nfolds = 5,
   class_names = levels(d$class)
 )
-#> INFO [2026-12-17 13:55:41] Picking kumquats for row: 1
+#> INFO [2026-12-17 14:47:12] Picking kumquats for row: 1
 tour <- make_kumquat_tour(ks)
 animate_kumquat(tour, gif_file = tempfile(fileext = ".gif"), frames = 20)
 #> Using half_range 0.87
