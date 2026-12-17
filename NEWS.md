@@ -1,4 +1,33 @@
-# kumquat 1.2.0
+# kumquat 2.0.0
+
+## Breaking changes
+
+* Points of interest are now given as data rows instead of row numbers.
+  `kumquat()` takes `pois` as a data frame with one row per point of
+  interest, and `generate_perturbations()` takes `poi` as a single-row data
+  frame, so explanations can be made at points that are not in the training
+  data. Replace `kumquat(model, data, 1)` with
+  `kumquat(model, data, data[1, ])`.
+* `generate_perturbations()` now defaults `predictors` to the columns of
+  `poi` rather than of `data`.
+* The `point_of_interest` element of each `kumquat()` result is now the data
+  row of the point of interest rather than its row number.
+
+## Tours of explanations
+
+* New `make_kumquat_tour()` collects the neighbourhood (as a cube), the
+  perturbations, the point of interest and the part of the surrogate's
+  decision boundary inside the neighbourhood, scaled so that the
+  neighbourhood is the unit cube. Perturbations where the surrogate disagrees
+  with the black box are faded, and the tour starts looking along the normal
+  of the boundary so that it first appears edge-on.
+* New `animate_kumquat()` plays the tour with `tourr`, as a projection or a
+  slice tour centred at the point of interest, on screen or to a GIF.
+* New `explore_kumquat()` shows the tour as an interactive `detourr` widget.
+* New vignette, `vignette("high-dimensional-tours")`, on looking at
+  explanations with more than two features.
+
+## Local models
 
 * `kumquat()` gains `perturb_fun`, `weight_fun` and `surrogate_fun` arguments,
   so each step of the pipeline can be replaced by a user-written function.
@@ -20,6 +49,10 @@
   followed the order of `class_names`, so passing e.g. `unique(data$class)`
   could swap them. `class_names` is now only used for numeric (0/1) predictions.
 * `fit_local_model()` gains a `weights` argument, and `kumquat()` gains `weighted`, `kernel_width` and `dist_fun` arguments to fit the local model with proximity weights.
+
+## Documentation
+
+* New vignette, `vignette("comparison_guide")`, comparing kumquat with lime.
 
 # kumquat 1.1.0
 
