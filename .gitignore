@@ -11,3 +11,4 @@ dooing.json
 
 /.quarto/
 **/*.quarto_ipynb
+revdep
