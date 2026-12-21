@@ -48,6 +48,10 @@
 <li>The <code>point_of_interest</code> element of each <code><a href="../reference/kumquat.html">kumquat()</a></code> result is now the data row of the point of interest rather than its row number.</li>
 </ul></div>
 <div class="section level3">
+<h3 id="diagnostics-2-0-0">Diagnostics<a class="anchor" aria-label="anchor" href="#diagnostics-2-0-0"></a></h3>
+<ul><li>New <code><a href="../reference/pinch_fidelity.html">pinch_fidelity()</a></code> returns, for each point of interest, the proportion of perturbations on which the local surrogate agrees with the black-box model, optionally weighted by the perturbation weights.</li>
+</ul></div>
+<div class="section level3">
 <h3 id="tours-of-explanations-2-0-0">Tours of explanations<a class="anchor" aria-label="anchor" href="#tours-of-explanations-2-0-0"></a></h3>
 <ul><li>New <code><a href="../reference/make_kumquat_tour.html">make_kumquat_tour()</a></code> collects the neighbourhood (as a cube), the perturbations, the point of interest and the part of the surrogate’s decision boundary inside the neighbourhood, scaled so that the neighbourhood is the unit cube. Perturbations where the surrogate disagrees with the black box are faded, and the tour starts looking along the normal of the boundary so that it first appears edge-on.</li>
 <li>New <code><a href="../reference/animate_kumquat.html">animate_kumquat()</a></code> plays the tour with <code>tourr</code>, as a projection or a slice tour centred at the point of interest, on screen or to a GIF.</li>

@@ -109,7 +109,7 @@ ks <- kumquat(
   nfolds = 5,
   class_names = levels(d$class)
 )
-#> INFO [2026-12-17 14:47:19] Picking kumquats for row: 1
+#> INFO [2026-12-21 13:23:45] Picking kumquats for row: 1
 tour <- make_kumquat_tour(ks, id = 1)
 tour$basis
 #>      [,1] [,2]

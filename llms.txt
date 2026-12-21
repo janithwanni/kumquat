@@ -385,6 +385,8 @@ elements.
   : Complete Local Interpretation Pipeline
 - [`make_kumquat_tour()`](https://janithwanni.github.io/kumquat/reference/make_kumquat_tour.md)
   : Build a tour of a kumquat explanation
+- [`pinch_fidelity()`](https://janithwanni.github.io/kumquat/reference/pinch_fidelity.md)
+  : Fidelity of the Local Surrogates of Kumquat Objects
 - [`pinch_importance()`](https://janithwanni.github.io/kumquat/reference/pinch_importance.md)
   : Extract and Combine Feature Importances from Kumquat Objects
 - [`plot_interest()`](https://janithwanni.github.io/kumquat/reference/plot_interest.md)

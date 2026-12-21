@@ -78,7 +78,7 @@ along with their decision boundary.
 
 ### Models
 
-    #> INFO [2026-12-17 14:47:40] Picking kumquats for row: 1
+    #> INFO [2026-12-21 13:24:01] Picking kumquats for row: 1
 
 ``` r
 

@@ -19,6 +19,14 @@
   result is now the data row of the point of interest rather than its
   row number.
 
+### Diagnostics
+
+- New
+  [`pinch_fidelity()`](https://janithwanni.github.io/kumquat/reference/pinch_fidelity.md)
+  returns, for each point of interest, the proportion of perturbations
+  on which the local surrogate agrees with the black-box model,
+  optionally weighted by the perturbation weights.
+
 ### Tours of explanations
 
 - New
