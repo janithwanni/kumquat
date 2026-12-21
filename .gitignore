@@ -12,3 +12,4 @@ dooing.json
 /.quarto/
 **/*.quarto_ipynb
 revdep
+/.DS_Store
