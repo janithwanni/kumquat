@@ -455,6 +455,37 @@ describe("kumquat with replaced steps", {
     expect_named(pinch_importance(ks), c("x", "y"))
   })
 
+  it("measures surrogate fidelity with pinch_fidelity()", {
+    ks <- kumquat(rf_bundle, d_vertical, poi, class_names = classes, nfolds = 5)
+    f <- pinch_fidelity(ks)
+    expect_length(f, length(ks))
+    expect_true(all(f >= 0 & f <= 1))
+    expected <- mean(
+      as.character(ks[[1]]$local_model$glm_predictions) ==
+        as.character(ks[[1]]$perturbations$pred)
+    )
+    expect_equal(f[[1]], expected)
+    # without weights, the weighted version is the same
+    expect_equal(pinch_fidelity(ks, weighted = TRUE), f)
+  })
+
+  it("weights pinch_fidelity() by the perturbation weights", {
+    k <- list(list(
+      perturbations = data.frame(pred = c("A", "A", "B")),
+      local_model = list(glm_predictions = c("A", "B", "B"), weights = c(1, 0, 1))
+    ))
+    expect_equal(pinch_fidelity(k), 2 / 3)
+    expect_equal(pinch_fidelity(k, weighted = TRUE), 1)
+  })
+
+  it("gives full fidelity to a constant surrogate on one-class perturbations", {
+    k <- list(list(
+      perturbations = data.frame(pred = c("B", "B")),
+      local_model = list(glm_predictions = "B", weights = NULL)
+    ))
+    expect_equal(pinch_fidelity(k), 1)
+  })
+
   it("validates the output of replaced steps", {
     expect_error(
       kumquat(rf_bundle, d_vertical, poi,
