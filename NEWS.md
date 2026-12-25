@@ -59,6 +59,8 @@
 ## Documentation
 
 * New vignette, `vignette("comparison_guide")`, comparing kumquat with lime.
+* The Title and Description now follow the accompanying paper, and a repeated
+  word ("Local Local") is removed.
 
 # kumquat 1.1.0
 

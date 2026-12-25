@@ -1,9 +1,20 @@
 Package: kumquat
-Title: A Smaller Version of LIME 
+Title: A Simplified Software Design for LIME
 Version: 2.0.0
 Authors@R: 
-    person("Janith", "Wanniarachchi", , "janithcwanni@gmail.com", role = c("aut", "cre", "cph"))
-Description: The existing implementation of 'lime' can be quite limiting in understanding the underlying components that make Local Local interpretable model-agnostic explanations (LIME) work. 'kumquat' is a simpler implementation of 'lime' that is easier to understand and is more transparent on the pieces that come together to make LIME work. For more details on LIME, see Ribeiro, Singh, and Guestrin (2016) <doi:10.1145/2939672.2939778>.
+    person("Janith", "Wanniarachchi", , "janithcwanni@gmail.com", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-7945-1036"))
+Description: Local interpretable model-agnostic explanations (LIME), described
+    by Ribeiro, Singh, and Guestrin (2016) <doi:10.1145/2939672.2939778>,
+    explain a prediction of a black-box model with a simple surrogate fitted to
+    perturbations around the observation. Implementations such as 'lime'
+    return only a summary of the surrogate. Here each step of a simplified
+    variant of LIME (generating the perturbations, weighting them and fitting
+    the surrogate) is a separate function whose output is returned, and any
+    step can be replaced by a user-written function. Explanations can then be
+    checked against the black-box model and drawn in the data space, and
+    variants of LIME can be prototyped by rewriting one step. Four synthetic
+    datasets with known decision boundaries are included.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
