@@ -42,7 +42,7 @@ ks <- kumquat(
   data.frame(x = 0.3, y = 0),
   class_names = levels(d_vertical$class)
 )
-#> INFO [2026-12-21 13:23:45] Picking kumquats for row: 1
+#> INFO [2026-12-25 07:41:18] Picking kumquats for row: 1
 pinch_fidelity(ks)
 #> [1] 1
 ```

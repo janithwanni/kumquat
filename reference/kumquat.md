@@ -160,7 +160,7 @@ ks <- kumquat(
   d_vertical[1,],
   class_names = unique(d_vertical$class)
 )
-#> INFO [2026-12-21 13:23:43] Picking kumquats for row: 1
+#> INFO [2026-12-25 07:41:15] Picking kumquats for row: 1
 
 # Replace the perturbation step with uniform random sampling in the box
 random_box <- function(poi, radius, predictor_vars) {
@@ -177,5 +177,5 @@ ks_random <- kumquat(
   class_names = levels(d_vertical$class),
   perturb_fun = random_box
 )
-#> INFO [2026-12-21 13:23:43] Picking kumquats for row: 1
+#> INFO [2026-12-25 07:41:15] Picking kumquats for row: 1
 ```
